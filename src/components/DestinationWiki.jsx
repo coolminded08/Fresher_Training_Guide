@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { jkDistricts, seasonalPitchData } from '../data/districtsData';
+import { RegionalMapHub } from './RegionalMapHub';
 import { Search, MapPin, Compass, Snowflake, Sun, CloudRain, Sparkles, AlertTriangle, X, Info, Utensils, PlaneTakeoff, Train, Car } from 'lucide-react';
 
 export const DestinationWiki = () => {
@@ -71,6 +72,9 @@ export const DestinationWiki = () => {
           </div>
         </div>
       </div>
+
+      {/* Chapter 3 Schematic Radial Map & Regional Hubs (Page 6 Map & Extended Regions) */}
+      <RegionalMapHub />
 
       {/* 4-Season Pitch Guide */}
       <div className="space-y-4">
