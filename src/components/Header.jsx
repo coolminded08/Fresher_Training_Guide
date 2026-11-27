@@ -1,9 +1,10 @@
 import React from 'react';
-import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck } from 'lucide-react';
+import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car } from 'lucide-react';
 
 export const Header = ({ activeTab, setActiveTab }) => {
   const tabs = [
     { id: 'wiki', label: 'Destination Guide', icon: Compass, badge: '20 Districts' },
+    { id: 'cabs', label: 'Cabs & Fleet Guide', icon: Car, badge: 'Ertiga, Sumo, Crysta, Tempo' },
     { id: 'costing', label: 'Costing Engine', icon: Calculator, badge: 'Live Math' },
     { id: 'itineraries', label: 'Itinerary Plans', icon: CalendarDays, badge: '6 Packages' },
     { id: 'crm', label: 'CRM & Lead Tracker', icon: Users, badge: 'Excel Export' },
@@ -30,7 +31,7 @@ export const Header = ({ activeTab, setActiveTab }) => {
                 </span>
               </div>
               <p className="text-xs text-slate-400 m-0 mt-0.5">
-                Jammu & Kashmir Trip Advisor Academy • Costing, CRM & Conversion OS
+                Jammu & Kashmir Trip Advisor Academy • Fleet, Costing, CRM & Conversion OS
               </p>
             </div>
           </div>
@@ -38,7 +39,7 @@ export const Header = ({ activeTab, setActiveTab }) => {
           {/* Quick Info Badge */}
           <div className="hidden lg:flex items-center gap-2 text-xs text-slate-400 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
             <ShieldCheck className="w-4 h-4 text-amber-400" />
-            <span>Includes 20 Districts, Local Union Taxi Rules & B2B Rates</span>
+            <span>Includes 20 Districts, Fleet Guide & Local Union Rules</span>
           </div>
         </div>
 
