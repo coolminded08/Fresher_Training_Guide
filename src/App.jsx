@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Header } from './components/Header';
+import { HistoryGuide } from './components/HistoryGuide';
 import { DestinationWiki } from './components/DestinationWiki';
 import { CabFleetGuide } from './components/CabFleetGuide';
 import { HotelDirectory } from './components/HotelDirectory';
@@ -10,7 +11,7 @@ import { ScriptVault } from './components/ScriptVault';
 import { CareerRoadmap } from './components/CareerRoadmap';
 
 export function App() {
-  const [activeTab, setActiveTab] = useState('hotels');
+  const [activeTab, setActiveTab] = useState('history');
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-950">
@@ -19,6 +20,7 @@ export function App() {
 
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+        {activeTab === 'history' && <HistoryGuide />}
         {activeTab === 'wiki' && <DestinationWiki />}
         {activeTab === 'cabs' && <CabFleetGuide />}
         {activeTab === 'hotels' && <HotelDirectory />}
