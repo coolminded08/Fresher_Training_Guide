@@ -1,0 +1,8 @@
+Lead_ID,Date_Received,Client_Name,Phone_Number,Email,Origin_City,No_of_Pax,Travel_Month,Duration,Hotel_Category,Cab_Type,Quoted_Amount,Status,Next_Followup_Date,Assigned_To,Notes
+JK-2024-001,2024-10-01,Amit Sharma,+91 98201 12345,amit.sharma@example.com,Mumbai,2,December,5N/6D,3-Star Deluxe,Sedan,52000,Won,2024-10-05,Rahul Verma,Token 15000 received. Honeymoon couple. Flower bed booked.
+JK-2024-002,2024-10-02,Priya Patel,+91 98795 67890,priya.patel@example.com,Ahmedabad,4,January,6N/7D,4-Star Premium,Innova Crysta,118000,Negotiation,2024-10-06,Rahul Verma,Family traveling with elderly parents. Demanded ground floor rooms.
+JK-2024-003,2024-10-03,Rohan Deshmukh,+91 99220 34567,rohan.d@example.com,Pune,2,November,4N/5D,3-Star Deluxe,Sedan,44000,Proposal Sent,2024-10-05,Ananya Sen,Sent quote on WhatsApp. Followed up on Day 2.
+JK-2024-004,2024-10-03,Vikas Gupta,+91 98111 89012,vikas.gupta@example.com,Delhi,6,December,5N/6D,3-Star Deluxe,Innova,135000,Contacted,2024-10-04,Rahul Verma,Called. Wants Vaishno Devi + Srinagar combo. Customizing plan.
+JK-2024-005,2024-10-04,Suresh Menon,+91 94470 56789,suresh.m@example.com,Kochi,2,March,5N/6D,5-Star Luxury,Innova Crysta,142000,New,2024-10-04,Ananya Sen,Inquired for Tulip season. Need high-end properties like Khyber/Vivanta.
+JK-2024-006,2024-10-04,Kavita Rao,+91 98450 23456,kavita.rao@example.com,Bengaluru,3,December,5N/6D,3-Star Deluxe,Sedan,69000,Follow Up,2024-10-06,Rahul Verma,Sent Gondola ticket booking link. Waiting for flight booking.
+JK-2024-007,2024-10-04,Manish Agarwal,+91 93300 78901,manish.a@example.com,Kolkata,5,April,6N/7D,3-Star Deluxe,Innova,125000,Lost,2024-10-05,Ananya Sen,Postponed trip due to school exams. Mark for re-engagement in May.
