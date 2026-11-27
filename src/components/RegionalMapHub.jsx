@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
-import { Compass, MapPin, Clock, Car, Sparkles, Navigation, Info, ArrowUpRight } from 'lucide-react';
+import { destinationExplorationData } from '../data/destinationExplorationData';
+import { Compass, MapPin, Clock, Car, Sparkles, Navigation, Info, ArrowUpRight, Mountain, Backpack, Footprints, Ticket, AlertCircle } from 'lucide-react';
 
 export const RegionalMapHub = () => {
   const [activeCircuit, setActiveCircuit] = useState('classic'); // 'classic', 'offbeat', 'jammu', 'all'
-  const [selectedNode, setSelectedNode] = useState(null);
+  const [selectedNode, setSelectedNode] = useState('gulmarg');
+  const [inspectorSubTab, setInspectorSubTab] = useState('places'); // 'places', 'trekking', 'packs', 'logistics'
 
   // Circuits Data
   const classicDestinations = [
@@ -12,11 +14,11 @@ export const RegionalMapHub = () => {
       name: 'Gulmarg',
       distance: '51 km',
       time: '1.5 - 2 h',
-      color: 'teal', // teal is main hub
+      color: 'teal',
       direction: 'North-West (Baramulla)',
       bestSeason: 'Dec - Mar (Snow), May - Sep (Green Meadows)',
       cabRecommended: 'Sedan / Ertiga / Innova (Winter: 4x4 Chain at Tangmarg)',
-      highlights: 'World-highest Gondola Phase 1 & 2 to Apharwat (12,293 ft), Golf Course, St. Mary’s Church.',
+      highlights: 'Gondola Phase 1 & 2 to Apharwat (12,293 ft), Golf Course, St. Mary’s Church.',
       advisorTip: 'Book Gondola online weeks in advance! Tangmarg snow chain required in peak winter.'
     },
     {
@@ -24,7 +26,7 @@ export const RegionalMapHub = () => {
       name: 'Dachigam NP',
       distance: 'approx. 20 km',
       time: '45 min',
-      color: 'slate', // slate is day excursion
+      color: 'slate',
       direction: 'North-East (Harwan)',
       bestSeason: 'Apr - Oct',
       cabRecommended: 'Any commercial car (Dzire, Ertiga, Innova)',
@@ -195,13 +197,13 @@ export const RegionalMapHub = () => {
     }
   ];
 
-  // Pick destination list based on active circuit
   let activeDestinations = classicDestinations;
   if (activeCircuit === 'offbeat') activeDestinations = offbeatDestinations;
   if (activeCircuit === 'jammu') activeDestinations = jammuDestinations;
   if (activeCircuit === 'all') activeDestinations = [...classicDestinations, ...offbeatDestinations, ...jammuDestinations];
 
   const selectedData = activeDestinations.find((d) => d.id === selectedNode) || activeDestinations[0];
+  const detailedExploration = destinationExplorationData[selectedNode] || null;
 
   return (
     <div className="bg-slate-900/90 border border-slate-700/80 rounded-2xl p-6 space-y-6 shadow-2xl">
@@ -210,24 +212,24 @@ export const RegionalMapHub = () => {
         <div>
           <div className="flex items-center gap-2">
             <span className="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 px-2.5 py-0.5 rounded border border-amber-500/20">
-              Chapter 3: Interactive Regional Blueprint
+              Chapter 3: Interactive Regional Blueprint & Sub-Destinations
             </span>
-            <span className="text-xs text-slate-400">Radial Network Around Srinagar</span>
+            <span className="text-xs text-slate-400">Radial Network & Granular Exploration</span>
           </div>
           <h3 className="text-xl md:text-2xl font-black text-white mt-1.5 flex items-center gap-2">
             <Navigation className="w-5 h-5 text-amber-400" />
-            Key Destinations Around Srinagar & Extended Regional Hubs
+            Key Destinations Around Srinagar: Sights, Packs & Treks
           </h3>
           <p className="text-xs text-slate-300 mt-0.5">
-            Most Kashmir packages use Srinagar as the central base of operations. Explore distances, travel times, and directions below.
+            Click any destination on the radial hub below to drill down into internal exploration sights, trekking circuits, and tour packs.
           </p>
         </div>
 
         {/* Filter Pills */}
-        <div className="flex items-center gap-1.5 bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs">
+        <div className="flex items-center gap-1.5 bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs overflow-x-auto no-scrollbar">
           <button
             onClick={() => { setActiveCircuit('classic'); setSelectedNode('gulmarg'); }}
-            className={`px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer ${
+            className={`px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer whitespace-nowrap ${
               activeCircuit === 'classic'
                 ? 'bg-teal-600 text-white shadow-md shadow-teal-600/30'
                 : 'text-slate-400 hover:text-white'
@@ -237,7 +239,7 @@ export const RegionalMapHub = () => {
           </button>
           <button
             onClick={() => { setActiveCircuit('offbeat'); setSelectedNode('gurez'); }}
-            className={`px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer ${
+            className={`px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer whitespace-nowrap ${
               activeCircuit === 'offbeat'
                 ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/30'
                 : 'text-slate-400 hover:text-white'
@@ -247,7 +249,7 @@ export const RegionalMapHub = () => {
           </button>
           <button
             onClick={() => { setActiveCircuit('jammu'); setSelectedNode('katra'); }}
-            className={`px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer ${
+            className={`px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer whitespace-nowrap ${
               activeCircuit === 'jammu'
                 ? 'bg-amber-600 text-slate-950 font-black shadow-md shadow-amber-600/30'
                 : 'text-slate-400 hover:text-white'
@@ -257,7 +259,7 @@ export const RegionalMapHub = () => {
           </button>
           <button
             onClick={() => { setActiveCircuit('all'); setSelectedNode('gulmarg'); }}
-            className={`px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer ${
+            className={`px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer whitespace-nowrap ${
               activeCircuit === 'all'
                 ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/30'
                 : 'text-slate-400 hover:text-white'
@@ -269,58 +271,53 @@ export const RegionalMapHub = () => {
       </div>
 
       {/* Visual Radial Map Diagram Container */}
-      <div className="relative bg-slate-950/80 rounded-2xl border border-slate-800 p-6 md:p-10 flex flex-col items-center justify-center min-h-[420px] overflow-hidden">
-        {/* Subtle Background Radial Grid */}
-        <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-20">
-          <div className="w-[300px] h-[300px] rounded-full border border-dashed border-slate-600" />
-          <div className="absolute w-[480px] h-[480px] rounded-full border border-dashed border-slate-700" />
-        </div>
-
-        <div className="text-[11px] text-slate-400 italic mb-4 self-start">
-          *Schematic map, not to scale. Distances and driving times are approximate road figures from Srinagar. Click any destination box to inspect logistics!
-        </div>
-
+      <div className="relative bg-slate-950/80 rounded-2xl border border-slate-800 p-6 md:p-8 flex flex-col items-center justify-center min-h-[400px] overflow-hidden">
         {/* Center Node: SRINAGAR BASE OF OPERATIONS */}
-        <div className="relative z-20 my-4">
-          <div className="bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 border-2 border-blue-500 text-white px-7 py-3.5 rounded-2xl text-center shadow-2xl shadow-blue-500/20 ring-4 ring-blue-500/10">
+        <div className="relative z-20 my-2">
+          <div
+            onClick={() => setSelectedNode('srinagar')}
+            className={`cursor-pointer transition-all border-2 text-white px-7 py-3 rounded-2xl text-center shadow-2xl ${
+              selectedNode === 'srinagar'
+                ? 'bg-blue-900 border-amber-400 ring-4 ring-amber-400/20'
+                : 'bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 border-blue-500 hover:border-amber-400'
+            }`}
+          >
             <span className="text-[10px] font-black uppercase tracking-widest text-amber-400 block">
               SUMMER CAPITAL
             </span>
             <h4 className="text-xl font-black tracking-tight text-white m-0">SRINAGAR</h4>
             <span className="text-[11px] text-blue-200 block mt-0.5 font-medium">
-              Base of Operations
+              Base of Operations (Click to explore)
             </span>
           </div>
         </div>
 
         {/* Radial Destination Nodes Grid */}
-        <div className="relative z-10 w-full max-w-5xl grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-2">
+        <div className="relative z-10 w-full max-w-5xl grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5 mt-4">
           {activeDestinations.map((node) => {
-            const isSelected = (selectedNode || activeDestinations[0].id) === node.id;
+            const isSelected = selectedNode === node.id;
             
-            // Color styles matching Page 6
             let cardBg = 'bg-slate-800/80 border-slate-700 hover:border-slate-500 text-white';
             let badgeBg = 'bg-slate-700 text-slate-300';
             
             if (node.color === 'teal') {
               cardBg = isSelected
-                ? 'bg-teal-900/40 border-teal-400 ring-2 ring-teal-400/20 text-white'
+                ? 'bg-teal-900/50 border-teal-400 ring-2 ring-teal-400/30 text-white'
                 : 'bg-teal-950/60 border-teal-600/70 hover:border-teal-400 text-white';
               badgeBg = 'bg-teal-500/20 text-teal-300 border border-teal-500/30';
             } else if (node.color === 'emerald') {
               cardBg = isSelected
-                ? 'bg-emerald-900/40 border-emerald-400 ring-2 ring-emerald-400/20 text-white'
+                ? 'bg-emerald-900/50 border-emerald-400 ring-2 ring-emerald-400/30 text-white'
                 : 'bg-emerald-950/60 border-emerald-600/70 hover:border-emerald-400 text-white';
               badgeBg = 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30';
             } else if (node.color === 'amber') {
               cardBg = isSelected
-                ? 'bg-amber-900/40 border-amber-400 ring-2 ring-amber-400/20 text-white'
+                ? 'bg-amber-900/50 border-amber-400 ring-2 ring-amber-400/30 text-white'
                 : 'bg-amber-950/60 border-amber-600/70 hover:border-amber-400 text-white';
               badgeBg = 'bg-amber-500/20 text-amber-300 border border-amber-500/30';
             } else {
-              // Slate
               cardBg = isSelected
-                ? 'bg-slate-700/80 border-slate-400 ring-2 ring-slate-400/20 text-white'
+                ? 'bg-slate-700/80 border-slate-400 ring-2 ring-slate-400/30 text-white'
                 : 'bg-slate-800/80 border-slate-700 hover:border-slate-500 text-slate-200';
               badgeBg = 'bg-slate-900 text-slate-400 border border-slate-700';
             }
@@ -329,7 +326,7 @@ export const RegionalMapHub = () => {
               <div
                 key={node.id}
                 onClick={() => setSelectedNode(node.id)}
-                className={`p-4 rounded-xl border transition-all cursor-pointer shadow-lg flex flex-col justify-between space-y-2 ${cardBg}`}
+                className={`p-3.5 rounded-xl border transition-all cursor-pointer shadow-lg flex flex-col justify-between space-y-2 ${cardBg}`}
               >
                 <div className="flex items-start justify-between gap-1">
                   <div>
@@ -348,7 +345,7 @@ export const RegionalMapHub = () => {
                     <Clock className="w-3 h-3 text-amber-400" /> {node.time}
                   </span>
                   <span className="text-[10px] text-amber-300 font-semibold flex items-center gap-0.5">
-                    View Details <ArrowUpRight className="w-3 h-3" />
+                    {isSelected ? '● Active' : 'Explore Sights & Treks ▸'}
                   </span>
                 </div>
               </div>
@@ -359,64 +356,234 @@ export const RegionalMapHub = () => {
 
       {/* Selected Node Detailed Inspector Card */}
       {selectedData && (
-        <div className="bg-slate-800/90 border border-amber-500/30 rounded-2xl p-5 space-y-4">
+        <div className="bg-slate-800/90 border border-amber-500/30 rounded-2xl p-5 space-y-5">
+          {/* Header */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-700">
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20">
-                  Active Hub Inspector
+                <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 px-2.5 py-0.5 rounded border border-amber-500/20">
+                  Selected Destination
                 </span>
                 <span className="text-xs text-slate-400">{selectedData.direction}</span>
               </div>
               <h4 className="text-xl font-black text-white mt-1">
-                {selectedData.name} — Logistics & Operational Blueprint
+                {selectedData.name} — Full Destination Breakdown
               </h4>
             </div>
 
             <div className="flex items-center gap-3 bg-slate-900 px-4 py-2 rounded-xl border border-slate-700 text-xs">
               <div>
-                <span className="text-slate-400 block text-[10px]">Highway Distance:</span>
+                <span className="text-slate-400 block text-[10px]">Distance from Srinagar:</span>
                 <span className="font-bold text-amber-400">{selectedData.distance}</span>
               </div>
               <div className="border-l border-slate-700 pl-3">
-                <span className="text-slate-400 block text-[10px]">Driving Duration:</span>
+                <span className="text-slate-400 block text-[10px]">Estimated Road Time:</span>
                 <span className="font-bold text-emerald-400">{selectedData.time}</span>
               </div>
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-            <div className="bg-slate-900/60 p-3 rounded-xl border border-slate-800 space-y-1">
-              <span className="font-bold text-slate-400 uppercase tracking-wider text-[10px] block">
-                🗓️ Best Traveling Season
-              </span>
-              <p className="text-white font-medium">{selectedData.bestSeason}</p>
-            </div>
+          {/* Sub-Tabs: Places to Explore, Treks, Tour Packs, Logistics */}
+          <div className="flex items-center space-x-2 border-b border-slate-700/70 pb-2">
+            <button
+              onClick={() => setInspectorSubTab('places')}
+              className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                inspectorSubTab === 'places'
+                  ? 'bg-amber-500 text-slate-950 font-black shadow-md'
+                  : 'text-slate-300 hover:bg-slate-700'
+              }`}
+            >
+              <MapPin className="w-3.5 h-3.5" />
+              <span>Places to Explore ({detailedExploration ? detailedExploration.internalPlaces.length : 'Key Spots'})</span>
+            </button>
 
-            <div className="bg-slate-900/60 p-3 rounded-xl border border-slate-800 space-y-1">
-              <span className="font-bold text-slate-400 uppercase tracking-wider text-[10px] block">
-                🚗 Recommended Transport
-              </span>
-              <p className="text-white font-medium">{selectedData.cabRecommended}</p>
-            </div>
+            <button
+              onClick={() => setInspectorSubTab('trekking')}
+              className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                inspectorSubTab === 'trekking'
+                  ? 'bg-emerald-500 text-slate-950 font-black shadow-md'
+                  : 'text-slate-300 hover:bg-slate-700'
+              }`}
+            >
+              <Footprints className="w-3.5 h-3.5" />
+              <span>Trekking & Hiking Circuits ({detailedExploration ? detailedExploration.trekkingCircuits.length : 'Trails'})</span>
+            </button>
 
-            <div className="bg-slate-900/60 p-3 rounded-xl border border-slate-800 space-y-1">
-              <span className="font-bold text-slate-400 uppercase tracking-wider text-[10px] block">
-                ✨ Key Attractions
-              </span>
-              <p className="text-white font-medium">{selectedData.highlights}</p>
-            </div>
+            <button
+              onClick={() => setInspectorSubTab('packs')}
+              className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                inspectorSubTab === 'packs'
+                  ? 'bg-indigo-500 text-white font-black shadow-md'
+                  : 'text-slate-300 hover:bg-slate-700'
+              }`}
+            >
+              <Backpack className="w-3.5 h-3.5" />
+              <span>Tour Packages & Packs</span>
+            </button>
+
+            <button
+              onClick={() => setInspectorSubTab('logistics')}
+              className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                inspectorSubTab === 'logistics'
+                  ? 'bg-sky-500 text-slate-950 font-black shadow-md'
+                  : 'text-slate-300 hover:bg-slate-700'
+              }`}
+            >
+              <Car className="w-3.5 h-3.5" />
+              <span>Cab Logistics & Union Rules</span>
+            </button>
           </div>
 
-          <div className="bg-amber-500/10 border border-amber-500/30 p-3.5 rounded-xl flex items-start gap-2.5 text-xs text-amber-200">
-            <Sparkles className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
-            <div>
-              <strong className="text-amber-400 block uppercase tracking-wider text-[10px]">
-                Trip Advisor Sales & Operational Advice:
-              </strong>
-              <span>{selectedData.advisorTip}</span>
+          {/* Sub-Tab 1: PLACES TO EXPLORE */}
+          {inspectorSubTab === 'places' && (
+            <div className="space-y-3">
+              {detailedExploration ? (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  {detailedExploration.internalPlaces.map((place, idx) => (
+                    <div
+                      key={idx}
+                      className="bg-slate-900/80 p-4 rounded-xl border border-slate-700/80 space-y-2 hover:border-amber-500/40 transition-colors"
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <div>
+                          <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded">
+                            {place.type}
+                          </span>
+                          <h5 className="text-sm font-bold text-white mt-1">{place.name}</h5>
+                        </div>
+                        <span className="text-[10px] text-slate-400 bg-slate-800 px-2 py-1 rounded border border-slate-700">
+                          {place.altitude}
+                        </span>
+                      </div>
+
+                      <p className="text-xs text-slate-300 leading-relaxed">{place.desc}</p>
+
+                      <div className="pt-2 border-t border-slate-800 flex flex-col gap-1 text-[11px]">
+                        <span className="text-emerald-300 font-medium">
+                          🎟️ <strong>Ticket / Mode:</strong> {place.ticketCost}
+                        </span>
+                        <span className="text-amber-200/90 italic">
+                          💡 <em>Advisor Tip:</em> {place.tip}
+                        </span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="bg-slate-900/60 p-4 rounded-xl border border-slate-800 space-y-2 text-xs text-slate-300">
+                  <h5 className="text-sm font-bold text-white">{selectedData.name} Major Attractions</h5>
+                  <p>{selectedData.highlights}</p>
+                  <p className="text-amber-300 italic">💡 {selectedData.advisorTip}</p>
+                </div>
+              )}
             </div>
-          </div>
+          )}
+
+          {/* Sub-Tab 2: TREKKING & HIKING TRAILS */}
+          {inspectorSubTab === 'trekking' && (
+            <div className="space-y-3">
+              {detailedExploration && detailedExploration.trekkingCircuits.length > 0 ? (
+                <div className="space-y-3">
+                  {detailedExploration.trekkingCircuits.map((trek, idx) => (
+                    <div
+                      key={idx}
+                      className="bg-emerald-950/20 border border-emerald-500/30 p-4 rounded-xl space-y-2.5"
+                    >
+                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div className="flex items-center gap-2">
+                          <Footprints className="w-4 h-4 text-emerald-400 shrink-0" />
+                          <h5 className="text-sm font-bold text-white">{trek.name}</h5>
+                          <span className="text-[10px] text-emerald-300 bg-emerald-500/20 px-2 py-0.5 rounded font-mono font-bold">
+                            {trek.altitude}
+                          </span>
+                        </div>
+                        <div className="flex items-center gap-3 text-xs text-slate-300">
+                          <span>📍 Distance: <strong>{trek.distance}</strong></span>
+                          <span>⏱️ Time: <strong>{trek.duration}</strong></span>
+                          <span className="text-amber-400 font-semibold">[{trek.difficulty}]</span>
+                        </div>
+                      </div>
+
+                      <p className="text-xs text-slate-200 leading-relaxed">{trek.desc}</p>
+
+                      <div className="flex items-center justify-between text-[11px] pt-1 border-t border-emerald-500/20 text-emerald-200">
+                        <span>🗓️ <strong>Best Window:</strong> {trek.bestSeason}</span>
+                        <span>💡 <strong>Trekker Tip:</strong> {trek.tip}</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="bg-slate-900/60 p-6 rounded-xl border border-slate-800 text-center text-xs text-slate-400 space-y-2">
+                  <Mountain className="w-8 h-8 text-slate-600 mx-auto" />
+                  <p className="text-white font-semibold">Local Leisure Walks & Nature Trails</p>
+                  <p>Gentle pine forest trails, riverside walks, and pony rides available through local registered operators.</p>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Sub-Tab 3: TOUR PACKS & PACKAGES */}
+          {inspectorSubTab === 'packs' && (
+            <div className="space-y-3">
+              {detailedExploration && detailedExploration.tourPacks.length > 0 ? (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  {detailedExploration.tourPacks.map((pack, idx) => (
+                    <div
+                      key={idx}
+                      className="bg-indigo-950/30 border border-indigo-500/30 p-4 rounded-xl space-y-2 flex flex-col justify-between"
+                    >
+                      <div>
+                        <div className="flex items-center justify-between">
+                          <span className="text-[10px] font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-2 py-0.5 rounded border border-indigo-500/20">
+                            {pack.duration}
+                          </span>
+                          <span className="text-[11px] text-amber-300 font-medium">🎯 {pack.forWho}</span>
+                        </div>
+                        <h5 className="text-sm font-bold text-white mt-1.5">{pack.name}</h5>
+                        <p className="text-xs text-slate-300 mt-1 leading-relaxed">
+                          <strong>Standard Inclusions:</strong> {pack.inclusions}
+                        </p>
+                      </div>
+
+                      <div className="pt-2 border-t border-indigo-500/20 text-[10px] text-indigo-200 font-semibold">
+                        Ready to quote in Northern Shoveller itineraries
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="bg-slate-900/60 p-4 rounded-xl border border-slate-800 text-xs text-slate-300">
+                  <p className="font-bold text-white mb-1">Standard Package Integration:</p>
+                  <p>Included as part of Northern Shoveller 5N/6D, 6N/7D, or 7N/8D extended packages with dedicated transport and verified hotel vouchers.</p>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Sub-Tab 4: CAB LOGISTICS & LOCAL UNION RULES */}
+          {inspectorSubTab === 'logistics' && (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+              <div className="bg-slate-900/80 p-4 rounded-xl border border-slate-700/80 space-y-2">
+                <span className="font-bold text-slate-400 uppercase tracking-wider text-[10px] block flex items-center gap-1.5">
+                  <Car className="w-3.5 h-3.5 text-blue-400" /> Recommended Fleet for this Route
+                </span>
+                <p className="text-white font-bold text-sm">{selectedData.cabRecommended}</p>
+                <p className="text-slate-300">
+                  Ensure the correct vehicle is assigned. Standard sedan or Ertiga handles highway transit smoothly, while heavy snow or high passes require 4x4 or high ground clearance.
+                </p>
+              </div>
+
+              <div className="bg-amber-950/20 border border-amber-500/30 p-4 rounded-xl space-y-2 text-amber-200">
+                <span className="font-bold text-amber-400 uppercase tracking-wider text-[10px] block flex items-center gap-1.5">
+                  <AlertCircle className="w-3.5 h-3.5 text-amber-400" /> Mandatory Local Union Regulations
+                </span>
+                <p className="leading-relaxed">
+                  {selectedData.advisorTip}
+                </p>
+              </div>
+            </div>
+          )}
         </div>
       )}
     </div>

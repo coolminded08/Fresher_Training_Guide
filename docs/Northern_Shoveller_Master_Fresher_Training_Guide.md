@@ -412,3 +412,96 @@ Support / Approval Needed from TL:
 
 ---
 *Northern Shoveller Tour and Travels © 2026. Confidential & Proprietary Internal Training Document.*
+
+### Detailed Sub-Destinations, Tour Packs & Trekking Circuits
+
+#### A. Gulmarg (Meadow of Flowers)
+* **Granular Places to Explore:**
+  1. *Gondola Phase 1 (Kongdoori - 10,000 ft):* Gentle snow slopes, beginner skiing, snow tubing, cafes (₹810/pax).
+  2. *Gondola Phase 2 (Apharwat Peak - 12,293 ft):* High alpine snow wonderland, panoramic views of Nanga Parbat, year-round snow (₹1,010/pax).
+  3. *Kongdoori Chairlift (Phase 3 - 10,500 ft):* Open-air two-seater chairlift to Mary Shoulder slope (₹300/pax).
+  4. *18-Hole Historic Golf Course (1911):* Highest green golf course in the world.
+  5. *St. Mary's Victorian Church:* 110-year-old stone chapel in the meadows.
+  6. *Maharani Temple (Mohineshwar Shivalaya):* Built in 1915 by Queen Mohini Bai Sisodia.
+  7. *Strawberry Valley:* Rolling meadows where wild strawberries bloom in summer.
+  8. *Drung Frozen Waterfall (Tangmarg):* 3 km from Tangmarg; completely freezes into giant cascading icicles in Jan–Feb.
+  9. *Baba Reshi Shrine:* 15th-century multi-tiered wooden Sufi shrine in pine woods.
+  10. *Buta Pathri:* Pristine border eco-meadow opened recently near LOC (valid Govt ID required).
+* **Trekking & Hiking Circuits:**
+  1. *Alpather Lake Trek (Frozen Lake - 12,608 ft / 3,843 m):* 3.5 km hike from Apharwat Gondola Station. Moderate/Challenging boulder trail. Frozen till June.
+  2. *Khilanmarg Flower Meadow Hike (9,840 ft):* 4 km gentle hike through wild rose and carpet flower meadows with Dal Lake views.
+  3. *Ningli Nallah & Ferozepur Nallah:* 8 km easy riverbank pine trail with crystal trout streams.
+* **Specialized Tour Packs to Sell:**
+  1. *Gulmarg Day Excursion Pack:* Private cab, Tangmarg photo stop, Drung waterfall, Gondola boarding assistance.
+  2. *Gulmarg Luxury Snow & Ski Pack (1N/2D or 2N/3D):* Stay at 4★/5★ heated resort (Khyber/Nedous), Phase 1 & 2 Gondola tickets, ski instructor, bonfire dinner.
+  3. *Winter Skiing Certification Course Pack (5N/6D):* IISM certified trainer, daily ski passes, equipment hire, and heated stay.
+
+---
+
+#### B. Pahalgam (Valley of Shepherds)
+* **Granular Places to Explore:**
+  1. *Betaab Valley (Hajan Valley):* Bollywood blockbuster shooting lawn along crystal Lidder River (₹100 entry).
+  2. *Aru Valley (7,920 ft):* Pastoral mountain village 12 km uphill; base for Kolahoi Glacier & alpine lake treks.
+  3. *Chandanwari (9,500 ft):* 16 km from Pahalgam; Amarnath Yatra roadhead and thick snow point until May.
+  4. *Baisaran (Mini Switzerland of India - 8,000 ft):* High alpine hilltop meadow with ziplines and zorbing. Reachable ONLY by pony (₹1,200–₹1,800) or 5 km hike.
+  5. *Dabyan Valley & Kashmir Valley Viewpoint:* High ridge beyond Baisaran offering bird’s eye views of Lidder gorge.
+  6. *Lidder River Whitewater Rafting (Yanner):* Grade II, III & IV rapids (₹800–₹1,500/pax, May to Sep).
+  7. *Mamleshwar Shiva Temple:* 12th-century ancient stone shrine with a gold-plated sanctum.
+  8. *Lidder Amusement & Children's Park:* Riverside family leisure island park.
+* **Trekking & Hiking Circuits:**
+  1. *Tulian Lake Trek (12,086 ft / 3,684 m):* 16 km full-day trek (7–9 hrs) to a turquoise figure-8 glacial lake framed by jagged snow cliffs.
+  2. *Tarsar Marsar Alpine Lakes Trek (12,450 ft):* 6–7 days alpine trek starting from Aru Valley; traverses twin almond-shaped turquoise lakes.
+  3. *Kolahoi Glacier Base Trek (12,467 ft):* 3–4 days trek to the base of Kashmir’s majestic hanging glacier.
+* **Specialized Tour Packs to Sell:**
+  1. *Pahalgam Leisure Riverside Stay Pack (1N/2D or 2N/3D):* Riverside hotel on MAP, private cab via Saffron fields, ABC local union cab (Aru, Betaab, Chandanwari).
+  2. *Pahalgam Honeymoon Retreat Pack (2N/3D):* Boutique riverside cottage, candlelight dinner, private Baisaran pony trek, white-water river rafting.
+  3. *Pahalgam Adventure Trekker Pack (4N/5D):* Base stay in Aru, guided day trek to Tulian Lake or Lidderwat, camping gear, and meals.
+
+---
+
+#### C. Sonamarg (Meadow of Gold)
+* **Granular Places to Explore:**
+  1. *Thajiwas Glacier (9,840 ft):* Hanging glacier 3 km from market. Sledges, snow play, and waterfalls (pony or 45-min hike).
+  2. *Zero Point & Zoji La Pass (11,575 ft):* 25 km beyond Sonamarg on Ladakh border. Real snow walls in June/July (Sonamarg Union 4x4 cab ₹3,500–₹5,500).
+  3. *Baltal Valley:* Dramatic glacial valley at the foot of Zoji La; Amarnath Yatra basecamp.
+  4. *Sindh River Rapids & Fish Point:* Whitewater rafting and roadside fried Himalayan brown trout stalls.
+  5. *Nilagrad River Confluence:* Sacred mountain stream with red-tinged curative mineral water.
+  6. *Table Top & Shokh-dari:* High plateau viewpoint overlooking the entire Sonamarg valley.
+* **Trekking & Hiking Circuits:**
+  1. *Great Lakes of Kashmir Trek (KGL - 13,780 ft):* World-renowned 7-day trek starting from Shitkadi (Sonamarg); crosses 7 alpine lakes (Vishansar, Kishansar, Gadsar, Satsar, Gangabal).
+  2. *Thajiwas Glacier Snout Hike:* 3 km pleasant pine and birch forest trail (1.5 hrs round trip).
+* **Specialized Tour Packs to Sell:**
+  1. *Sonamarg Glaciers Day Excursion Pack:* Private cab, Sindh river rapids, Thajiwas glacier pony ride, evening return to Srinagar.
+  2. *Zero Point Snow Adventure Pack:* Private cab to Sonamarg + local union 4x4 to Zero Point snow slopes, snowmobile ride, and trout fish fry lunch.
+
+---
+
+#### D. Srinagar (Summer Capital & Hub)
+* **Granular Places to Explore:**
+  1. *Dal Lake Shikara Experience:* 1-hour sunset cruise, Char Chinar island, floating vegetable market (5:30 AM), Meena Bazaar shopping.
+  2. *Nigeen Lake Houseboats:* Peaceful, luxury boutique houseboats with zero boat clutter.
+  3. *Mughal Terraced Gardens:* Shalimar Bagh, Nishat Bagh, Chashme Shahi, and sunset at Pari Mahal.
+  4. *Shankaracharya Hilltop Temple:* 240 steps climb for 360° aerial panorama over Srinagar city.
+  5. *Old City Downtown Heritage:* Jamia Masjid (378 deodar pillars), Khanqah-e-Moula, Zaina Kadal bridge, and traditional Kashmiri bakeries.
+  6. *Astanmarg Viewpoint:* Elevated mountain ridge above Harwan for paragliding launches and sunset views.
+  7. *Dachigam National Park:* Protected sanctuary for the endangered Kashmiri Stag (Hangul).
+* **Trekking & Hiking Circuits:**
+  1. *Mount Mahadev Peak Trek (13,013 ft / 3,966 m):* Highest mountain peak in Srinagar; challenging full-day hike from Dara/Harwan.
+  2. *Astanmarg Ridge Trail:* Gentle 2-hour pine ridge walk.
+* **Specialized Tour Packs to Sell:**
+  1. *Srinagar Heritage & Mughal Splendor Pack (2N/3D):* 1N Hotel + 1N Houseboat, Shikara ride, Mughal gardens, Shankaracharya, Wazwan dinner.
+  2. *Srinagar Honeymoon Deluxe Houseboat Pack (3N/4D):* Nigeen Lake Houseboat, flower bed decoration, private sunset shikara, candlelit dinner, Kashmiri Kahwa.
+
+---
+
+#### E. Gurez Valley (Dawar - Frontier Paradise)
+* **Granular Places to Explore:**
+  1. *Dawar Town & Habba Khatoon Peak (12,800 ft peak):* Pyramid-shaped mountain peak named after the poetess queen.
+  2. *Habba Khatoon Natural Spring (Chashma):* Ice-cold sweet freshwater spring emerging from rock base.
+  3. *Kishanganga River:* Turquoise river with wild trout fishing and riverside wooden campsites.
+  4. *Razdan Pass (11,672 ft):* High mountain pass with sweeping views of Mount Harmukh (16,870 ft).
+  5. *Tulail Valley & Chakwali Border Village:* Shina wooden log villages along the Line of Control.
+* **Trekking Circuit:**
+  1. *Pukhraj Top Trek (10,800 ft):* 4–5 hour scenic hike above Dawar town with panoramic river valley views.
+* **Specialized Tour Pack to Sell:**
+  1. *Gurez Valley Frontier Expedition Pack (2N/3D Ex-Srinagar):* Dedicated 4x4 or SUV across Razdan Pass, 2 nights in Dawar wooden hotel/homestay, Habba Khatoon spring & Tulail excursion, all meals.
