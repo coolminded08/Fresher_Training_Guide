@@ -1,10 +1,11 @@
 import React from 'react';
-import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BookOpen } from 'lucide-react';
+import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BedDouble } from 'lucide-react';
 
 export const Header = ({ activeTab, setActiveTab }) => {
   const tabs = [
     { id: 'wiki', label: 'Destination Guide', icon: Compass, badge: '20 Districts' },
-    { id: 'cabs', label: 'Cabs & Fleet Guide', icon: Car, badge: 'Ertiga, Sumo, Crysta, Tempo' },
+    { id: 'cabs', label: 'Cabs & Fleet Guide', icon: Car, badge: 'Ertiga, Sumo, Crysta' },
+    { id: 'hotels', label: 'Hotels & Stays', icon: BedDouble, badge: 'Categories & Directory' },
     { id: 'costing', label: 'Costing Engine', icon: Calculator, badge: 'B2B/B2C Math' },
     { id: 'itineraries', label: 'Itinerary Plans', icon: CalendarDays, badge: '6 Packages' },
     { id: 'crm', label: 'CRM & Lead Tracker', icon: Users, badge: 'Excel Export' },
@@ -31,7 +32,7 @@ export const Header = ({ activeTab, setActiveTab }) => {
                 </span>
               </div>
               <p className="text-xs text-slate-400 m-0 mt-0.5">
-                Srinagar & Kashmir Tours • Destinations, Hotels, Cabs, Costing, CRM & Customer Communication
+                Srinagar & Kashmir Tours • Destinations, Cabs, Hotels, Costing, CRM & Customer Communication
               </p>
             </div>
           </div>
@@ -39,7 +40,7 @@ export const Header = ({ activeTab, setActiveTab }) => {
           {/* Quick Info Badge */}
           <div className="hidden lg:flex items-center gap-2 text-xs text-slate-400 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
             <ShieldCheck className="w-4 h-4 text-amber-400" />
-            <span>Official Training OS • NST Booking Life-Cycle & Checklists</span>
+            <span>Official Training OS • Verified Hotels, Fleet & Local Union Rules</span>
           </div>
         </div>
 
