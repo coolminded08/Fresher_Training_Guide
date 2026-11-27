@@ -3,6 +3,7 @@ import { Header } from './components/Header';
 import { HistoryGuide } from './components/HistoryGuide';
 import { DestinationWiki } from './components/DestinationWiki';
 import { RouteMatrix } from './components/RouteMatrix';
+import { PackingWeather } from './components/PackingWeather';
 import { CabFleetGuide } from './components/CabFleetGuide';
 import { HotelDirectory } from './components/HotelDirectory';
 import { CostingEngine } from './components/CostingEngine';
@@ -13,7 +14,7 @@ import { FAQHub } from './components/FAQHub';
 import { CareerRoadmap } from './components/CareerRoadmap';
 
 export function App() {
-  const [activeTab, setActiveTab] = useState('matrix');
+  const [activeTab, setActiveTab] = useState('packing');
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-950">
@@ -25,6 +26,7 @@ export function App() {
         {activeTab === 'history' && <HistoryGuide />}
         {activeTab === 'wiki' && <DestinationWiki />}
         {activeTab === 'matrix' && <RouteMatrix />}
+        {activeTab === 'packing' && <PackingWeather />}
         {activeTab === 'cabs' && <CabFleetGuide />}
         {activeTab === 'hotels' && <HotelDirectory />}
         {activeTab === 'costing' && <CostingEngine />}

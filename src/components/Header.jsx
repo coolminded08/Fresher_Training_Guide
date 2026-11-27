@@ -1,11 +1,12 @@
 import React from 'react';
-import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BedDouble, BookOpen, HelpCircle, Milestone } from 'lucide-react';
+import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BedDouble, BookOpen, HelpCircle, Milestone, CloudSun } from 'lucide-react';
 
 export const Header = ({ activeTab, setActiveTab }) => {
   const tabs = [
     { id: 'history', label: 'History & Heritage', icon: BookOpen, badge: 'Satisar to Modern' },
     { id: 'wiki', label: 'Destination Guide', icon: Compass, badge: '20 Districts' },
     { id: 'matrix', label: 'Route & Distance Matrix', icon: Milestone, badge: 'KM & Altitudes' },
+    { id: 'packing', label: 'Weather & Packing', icon: CloudSun, badge: '12 Months Radar' },
     { id: 'cabs', label: 'Cabs & Fleet Guide', icon: Car, badge: 'Ertiga, Sumo, Crysta' },
     { id: 'hotels', label: 'Hotels & Stays', icon: BedDouble, badge: 'Categories & Directory' },
     { id: 'costing', label: 'Costing Engine', icon: Calculator, badge: 'B2B/B2C Math' },
