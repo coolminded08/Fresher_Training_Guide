@@ -3,7 +3,7 @@ import { Users, Plus, Download, Filter, Phone, Mail, MapPin, Calendar, CheckCirc
 
 const initialLeads = [
   {
-    id: 'JK-2024-001',
+    id: 'NST-0001',
     date: '2024-10-01',
     name: 'Amit Sharma',
     phone: '+91 98201 12345',
@@ -17,11 +17,11 @@ const initialLeads = [
     quote: 52000,
     status: 'Won',
     followup: '2024-10-05',
-    assignedTo: 'Rahul Verma',
-    notes: 'Token ₹15,000 received. Honeymoon couple. Flower bed decoration requested.'
+    assignedTo: 'Northern Shoveller Rep',
+    notes: 'Token ₹15,000 received. Honeymoon couple. Flower bed decoration requested on Dal Lake Houseboat.'
   },
   {
-    id: 'JK-2024-002',
+    id: 'NST-0002',
     date: '2024-10-02',
     name: 'Priya Patel',
     phone: '+91 98795 67890',
@@ -35,11 +35,11 @@ const initialLeads = [
     quote: 118000,
     status: 'Negotiation',
     followup: '2024-10-06',
-    assignedTo: 'Rahul Verma',
-    notes: 'Family with senior citizens. Demanded ground-floor rooms and wheelchair assistance.'
+    assignedTo: 'Northern Shoveller Rep',
+    notes: 'Family with senior citizens. Demanded ground-floor rooms with heating and wheelchair assistance.'
   },
   {
-    id: 'JK-2024-003',
+    id: 'NST-0003',
     date: '2024-10-03',
     name: 'Rohan Deshmukh',
     phone: '+91 99220 34567',
@@ -53,11 +53,11 @@ const initialLeads = [
     quote: 44000,
     status: 'Proposal Sent',
     followup: '2024-10-05',
-    assignedTo: 'Ananya Sen',
+    assignedTo: 'Northern Shoveller Rep',
     notes: 'Sent quote on WhatsApp. Followed up on Day 2. Checking with wife.'
   },
   {
-    id: 'JK-2024-004',
+    id: 'NST-0004',
     date: '2024-10-03',
     name: 'Vikas Gupta',
     phone: '+91 98111 89012',
@@ -71,11 +71,11 @@ const initialLeads = [
     quote: 135000,
     status: 'Contacted',
     followup: '2024-10-04',
-    assignedTo: 'Rahul Verma',
-    notes: 'Called within 5 mins. Wants Vaishno Devi + Srinagar combo. Customizing plan.'
+    assignedTo: 'Northern Shoveller Rep',
+    notes: 'Called within 5 mins. Wants Vaishno Devi (Katra) + Srinagar combo. Customizing plan.'
   },
   {
-    id: 'JK-2024-005',
+    id: 'NST-0005',
     date: '2024-10-04',
     name: 'Suresh Menon',
     phone: '+91 94470 56789',
@@ -89,11 +89,11 @@ const initialLeads = [
     quote: 142000,
     status: 'New',
     followup: '2024-10-04',
-    assignedTo: 'Ananya Sen',
+    assignedTo: 'Northern Shoveller Rep',
     notes: 'Inquired for Tulip season. High-end client interested in The Khyber or Vivanta.'
   },
   {
-    id: 'JK-2024-006',
+    id: 'NST-0006',
     date: '2024-10-04',
     name: 'Kavita Rao',
     phone: '+91 98450 23456',
@@ -107,11 +107,11 @@ const initialLeads = [
     quote: 69000,
     status: 'Follow Up',
     followup: '2024-10-06',
-    assignedTo: 'Rahul Verma',
+    assignedTo: 'Northern Shoveller Rep',
     notes: 'Sent Gondola booking tutorial. Waiting for flight tickets to be finalized.'
   },
   {
-    id: 'JK-2024-007',
+    id: 'NST-0007',
     date: '2024-10-04',
     name: 'Manish Agarwal',
     phone: '+91 93300 78901',
@@ -125,7 +125,7 @@ const initialLeads = [
     quote: 125000,
     status: 'Lost',
     followup: '2024-10-05',
-    assignedTo: 'Ananya Sen',
+    assignedTo: 'Northern Shoveller Rep',
     notes: 'Postponed trip due to school board exams. Marked for re-engagement in May.'
   }
 ];
@@ -176,7 +176,7 @@ export const LeadCRM = () => {
     if (!newLead.name || !newLead.phone) return;
 
     const created = {
-      id: `JK-2024-00${leads.length + 1}`,
+      id: `NST-${1000 + leads.length + 1}`,
       date: new Date().toISOString().split('T')[0],
       name: newLead.name,
       phone: newLead.phone,
@@ -190,7 +190,7 @@ export const LeadCRM = () => {
       quote: parseInt(newLead.quote) || 50000,
       status: 'New',
       followup: new Date().toISOString().split('T')[0],
-      assignedTo: 'You',
+      assignedTo: 'Northern Shoveller Advisor',
       notes: newLead.notes || 'Inbound inquiry captured.'
     };
 
@@ -212,7 +212,7 @@ export const LeadCRM = () => {
   // Export to CSV for Excel
   const exportToCSV = () => {
     const headers = [
-      'Lead_ID',
+      'Booking_ID',
       'Date_Received',
       'Client_Name',
       'Phone_Number',
@@ -251,7 +251,7 @@ export const LeadCRM = () => {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement('a');
     link.setAttribute('href', encodedUri);
-    link.setAttribute('download', `JK_Travel_Sales_Leads_${new Date().toISOString().split('T')[0]}.csv`);
+    link.setAttribute('download', `Northern_Shoveller_Lead_Tracker_${new Date().toISOString().split('T')[0]}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -260,19 +260,20 @@ export const LeadCRM = () => {
   // Copy DSR report to clipboard
   const copyDSR = () => {
     const dsrText = `==================================================
+NORTHERN SHOVELLER TOUR AND TRAVELS
 DAILY SALES REPORT (DSR)
 Date: ${new Date().toLocaleDateString('en-IN')}
-Sales Advisor: Travel Specialist
+Trip Advisor: Sales Specialist | Team Leader Desk
 ==================================================
-1. Total Leads in Pipeline:   ${totalLeads}
-2. Proposals Sent:             ${leads.filter((l) => l.status === 'Proposal Sent').length}
-3. Follow-ups Done Today:      ${leads.filter((l) => l.status === 'Follow Up').length}
-4. Active Negotiation Value:   ₹${pipelineValue.toLocaleString('en-IN')}
-5. Bookings Won Today:         ${wonCount} (₹${wonValue.toLocaleString('en-IN')})
-6. Lead Conversion Rate:       ${conversionRate}%
+1. Total Inquiries in Pipeline:  ${totalLeads}
+2. Formal Proposals Sent:        ${leads.filter((l) => l.status === 'Proposal Sent').length}
+3. Follow-ups Done Today:        ${leads.filter((l) => l.status === 'Follow Up').length}
+4. Active Negotiation Pipeline:  Rs. ${pipelineValue.toLocaleString('en-IN')}
+5. Bookings Confirmed (Won):     ${wonCount} (Rs. ${wonValue.toLocaleString('en-IN')})
+6. Lead Conversion Efficiency:   ${conversionRate}%
 ==================================================
-Key Pipeline Highlight:
-"File JK-2024-002 (Priya Patel, 4 Pax) in hot negotiation. Expecting token tomorrow morning."`;
+Top File Status:
+"NST-0002 (Priya Patel, 4 Pax, Innova Crysta) in active negotiation. Expecting advance token tomorrow."`;
 
     navigator.clipboard.writeText(dsrText);
     setCopiedDsr(true);
@@ -304,13 +305,13 @@ Key Pipeline Highlight:
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/10 text-sky-400 border border-sky-500/20 mb-2">
-            <Users className="w-3.5 h-3.5" /> Lead Management & CRM Simulator
+            <Users className="w-3.5 h-3.5" /> Chapter 9: Daily Operations & CRM Lead Tracker
           </div>
           <h2 className="text-2xl font-bold text-white tracking-tight">
-            Sales Lead Pipeline, Follow-up Cadence & DSR
+            Northern Shoveller Lead Pipeline & Daily Sales Report (DSR)
           </h2>
           <p className="text-xs text-slate-400">
-            Log fresh inquiries, track lead stages from first contact to token closure, generate your Daily Sales Report (DSR), and export directly to Microsoft Excel / CSV.
+            Track inquiries through the 7-stage booking life-cycle with official NST booking IDs, manage follow-up cadences, and export directly to Microsoft Excel / CSV.
           </p>
         </div>
 
@@ -320,7 +321,7 @@ Key Pipeline Highlight:
             className="inline-flex items-center gap-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-3.5 py-2 rounded-xl text-xs transition-all cursor-pointer shadow-lg shadow-amber-500/20"
           >
             <Plus className="w-4 h-4" />
-            <span>Add New Lead</span>
+            <span>Add Inbound Lead</span>
           </button>
           <button
             onClick={copyDSR}
@@ -366,7 +367,7 @@ Key Pipeline Highlight:
           <div className="text-2xl font-black text-emerald-400">
             {wonCount} <span className="text-sm font-semibold text-slate-400">Files</span>
           </div>
-          <span className="text-[10px] text-emerald-300">₹{wonValue.toLocaleString('en-IN')} advance revenue</span>
+          <span className="text-[10px] text-emerald-300">₹{wonValue.toLocaleString('en-IN')} revenue confirmed</span>
         </div>
 
         <div className="bg-slate-800/80 p-4 rounded-xl border border-slate-700 space-y-1">
@@ -404,7 +405,7 @@ Key Pipeline Highlight:
           <table className="w-full text-left border-collapse text-xs">
             <thead>
               <tr className="bg-slate-800/80 text-slate-400 font-bold uppercase tracking-wider border-b border-slate-700 text-[11px]">
-                <th className="py-3 px-4">Lead ID & Date</th>
+                <th className="py-3 px-4">Booking ID & Date</th>
                 <th className="py-3 px-4">Client Details</th>
                 <th className="py-3 px-4">Travel Plan</th>
                 <th className="py-3 px-4">Quote (₹)</th>
@@ -505,7 +506,7 @@ Key Pipeline Highlight:
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm">
           <div className="bg-slate-900 border border-slate-700 rounded-2xl max-w-lg w-full p-6 space-y-4 shadow-2xl">
             <h3 className="text-lg font-bold text-white flex items-center gap-2">
-              <Plus className="w-5 h-5 text-amber-400" /> Log New Kashmir Inbound Lead
+              <Plus className="w-5 h-5 text-amber-400" /> Log New Northern Shoveller Lead
             </h3>
 
             <form onSubmit={handleAddLead} className="space-y-3 text-xs">

@@ -1,15 +1,15 @@
 import React from 'react';
-import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car } from 'lucide-react';
+import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BookOpen } from 'lucide-react';
 
 export const Header = ({ activeTab, setActiveTab }) => {
   const tabs = [
     { id: 'wiki', label: 'Destination Guide', icon: Compass, badge: '20 Districts' },
     { id: 'cabs', label: 'Cabs & Fleet Guide', icon: Car, badge: 'Ertiga, Sumo, Crysta, Tempo' },
-    { id: 'costing', label: 'Costing Engine', icon: Calculator, badge: 'Live Math' },
+    { id: 'costing', label: 'Costing Engine', icon: Calculator, badge: 'B2B/B2C Math' },
     { id: 'itineraries', label: 'Itinerary Plans', icon: CalendarDays, badge: '6 Packages' },
     { id: 'crm', label: 'CRM & Lead Tracker', icon: Users, badge: 'Excel Export' },
     { id: 'scripts', label: 'Sales Scripts', icon: MessageSquareQuote, badge: 'WhatsApp & Email' },
-    { id: 'career', label: 'Career & DSR', icon: TrendingUp, badge: 'Hierarchy & Salary' }
+    { id: 'career', label: 'Operations & Career', icon: TrendingUp, badge: 'Checklists & DSR' }
   ];
 
   return (
@@ -18,20 +18,20 @@ export const Header = ({ activeTab, setActiveTab }) => {
         <div className="flex items-center justify-between py-3.5">
           {/* Logo & Brand */}
           <div className="flex items-center gap-3">
-            <div className="h-11 w-11 rounded-xl bg-gradient-to-br from-amber-500 to-rose-600 flex items-center justify-center shadow-lg shadow-amber-500/20 text-white font-bold text-xl">
-              🏔️
+            <div className="h-11 w-11 rounded-xl bg-gradient-to-br from-amber-500 via-orange-600 to-rose-600 flex items-center justify-center shadow-lg shadow-orange-500/20 text-white font-black text-xl">
+              🦆
             </div>
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-xl font-bold text-white tracking-tight leading-none m-0">
-                  J&K Travel Sales Accelerator
+                  Northern Shoveller Tour and Travels
                 </h1>
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
-                  <Sparkles className="w-3 h-3" /> Fresher Pro
+                  <Sparkles className="w-3 h-3" /> Fresher Training Academy
                 </span>
               </div>
               <p className="text-xs text-slate-400 m-0 mt-0.5">
-                Jammu & Kashmir Trip Advisor Academy • Fleet, Costing, CRM & Conversion OS
+                Srinagar & Kashmir Tours • Destinations, Hotels, Cabs, Costing, CRM & Customer Communication
               </p>
             </div>
           </div>
@@ -39,7 +39,7 @@ export const Header = ({ activeTab, setActiveTab }) => {
           {/* Quick Info Badge */}
           <div className="hidden lg:flex items-center gap-2 text-xs text-slate-400 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700">
             <ShieldCheck className="w-4 h-4 text-amber-400" />
-            <span>Includes 20 Districts, Fleet Guide & Local Union Rules</span>
+            <span>Official Training OS • NST Booking Life-Cycle & Checklists</span>
           </div>
         </div>
 

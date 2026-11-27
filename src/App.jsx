@@ -31,14 +31,14 @@ export function App() {
       <footer className="bg-slate-900 border-t border-slate-800 py-6 mt-12 text-xs text-slate-400">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <span className="font-bold text-white">J&K Travel Sales Operating System</span>
+            <span className="font-bold text-white">Northern Shoveller Tour and Travels</span>
             <span>•</span>
-            <span>Fresher Guide for Travel & Trip Advisors</span>
+            <span>Fresher Training Guide & Sales Operating System</span>
           </div>
 
           <div className="flex items-center gap-4 text-[11px]">
             <span className="text-slate-500">
-              Covers Fleet (Sedan, Ertiga, Sumo, Crysta, Tempo, Urbania) • 20 Districts • Local Unions
+              Covers 20 Districts • Fleet (Dzire, Ertiga, Sumo, Crysta, Urbania) • Local Union Regulations • NST Vouchers
             </span>
           </div>
         </div>
