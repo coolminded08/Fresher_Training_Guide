@@ -8,10 +8,11 @@ import { CostingEngine } from './components/CostingEngine';
 import { ItineraryBuilder } from './components/ItineraryBuilder';
 import { LeadCRM } from './components/LeadCRM';
 import { ScriptVault } from './components/ScriptVault';
+import { FAQHub } from './components/FAQHub';
 import { CareerRoadmap } from './components/CareerRoadmap';
 
 export function App() {
-  const [activeTab, setActiveTab] = useState('history');
+  const [activeTab, setActiveTab] = useState('faqs');
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-950">
@@ -28,6 +29,7 @@ export function App() {
         {activeTab === 'itineraries' && <ItineraryBuilder />}
         {activeTab === 'crm' && <LeadCRM />}
         {activeTab === 'scripts' && <ScriptVault />}
+        {activeTab === 'faqs' && <FAQHub />}
         {activeTab === 'career' && <CareerRoadmap />}
       </main>
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BedDouble, BookOpen } from 'lucide-react';
+import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BedDouble, BookOpen, HelpCircle } from 'lucide-react';
 
 export const Header = ({ activeTab, setActiveTab }) => {
   const tabs = [
@@ -11,6 +11,7 @@ export const Header = ({ activeTab, setActiveTab }) => {
     { id: 'itineraries', label: 'Itinerary Plans', icon: CalendarDays, badge: '6 Packages' },
     { id: 'crm', label: 'CRM & Lead Tracker', icon: Users, badge: 'Excel Export' },
     { id: 'scripts', label: 'Sales Scripts', icon: MessageSquareQuote, badge: 'WhatsApp & Email' },
+    { id: 'faqs', label: 'Advisor FAQs', icon: HelpCircle, badge: 'Easy Answers' },
     { id: 'career', label: 'Operations & Career', icon: TrendingUp, badge: 'Checklists & DSR' }
   ];
 
