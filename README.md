@@ -80,7 +80,14 @@ This repository is an end-to-end operational operating system designed to train 
    * AI Coaching potential vs **The 4 Hard Operational Limits of AI**.
    * 90-Day Advisor Progression Roadmap & Performance KPIs.
 
-10. **Career Architecture & Compensation Roadmap:**
+10. **Multi-Screen Responsive Layout & Day/Night Theme System:**
+    * Smooth 60/120fps responsive architecture supporting small phones (320px–414px), tablets (768px–1024px), laptops (1024px–1440px), and large desktop monitors (1440px+).
+    * Instant **Day (Light) & Night (Dark)** mode switch with local storage persistence and system preference sync.
+    * WCAG AAA accessible high-contrast color remapping in light mode for all cards, text, borders, inputs, and tables.
+    * Categorized Mobile Navigation Drawer (16 hubs grouped into Destinations, Fleet, Sales, and Operations) + touch-friendly pill switcher.
+    * Touch momentum table scrolling (`-webkit-overflow-scrolling: touch` with `min-w-[620px]` safeguard) and floating "Back to Top" button.
+
+11. **Career Architecture & Compensation Roadmap:**
    * 5-Step Career Ladder (Trainee -> Sales Executive -> Senior Specialist -> Team Leader -> Sales Manager).
    * Hour-by-hour daily timetable (09:30 AM to 07:00 PM).
    * Interactive Monthly Incentive & Take-Home Salary Calculator.
@@ -139,6 +146,7 @@ d:\Fresher Guide for Travel
 │   ├── 07_Kashmir_Food_PureVeg_Jain_Wazwan_Guide.md
 │   ├── 08_Kashmir_Emergency_SOS_AMS_District_Helplines_Guide.md
 │   ├── 09_Travel_Sales_Mastery_Consultative_Closing_Guide.md
+│   ├── 10_Responsive_Design_and_Theme_Architecture_Guide.md
 │   └── Northern_Shoveller_Master_Fresher_Training_Guide.md
 ├── templates/
 │   └── JK_Travel_Sales_Lead_Tracker_Template.csv  # Spreadsheet template for Excel/Google Sheets

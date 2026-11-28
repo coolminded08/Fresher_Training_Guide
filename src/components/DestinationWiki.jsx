@@ -253,7 +253,7 @@ export const DestinationWiki = () => {
       {/* District Detail Modal */}
       {selectedDistrict && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm overflow-y-auto">
-          <div className="bg-slate-900 border border-slate-700 rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-6 shadow-2xl relative">
+          <div className="bg-slate-900 border border-slate-700 rounded-2xl max-w-3xl w-full max-h-[90vh] mobile-scroll-y overscroll-contain p-4 sm:p-6 space-y-6 shadow-2xl relative">
             {/* Close Button */}
             <button
               onClick={() => setSelectedDistrict(null)}

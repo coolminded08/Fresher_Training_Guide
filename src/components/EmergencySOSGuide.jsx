@@ -260,8 +260,8 @@ export const EmergencySOSGuide = () => {
 
           {/* Master District Master-Detail Layout */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* District List (Col 1 & 2 on lg) */}
-            <div className="lg:col-span-2 space-y-3 max-h-[700px] overflow-y-auto pr-2 no-scrollbar">
+            {/* District List (Natural flow on mobile, scrollable on lg) */}
+            <div className="lg:col-span-2 space-y-3 lg:max-h-[700px] lg:overflow-y-auto pr-0 lg:pr-2 no-scrollbar">
               {filteredDistricts.map((d) => {
                 const isSelected = selectedDistrict?.id === d.id;
                 return (

@@ -170,7 +170,7 @@ export const ScriptVault = () => {
                   </span>
                   <span className="text-xs font-semibold text-white">{script.title}</span>
                 </div>
-                <div className="bg-slate-900/90 rounded-xl p-3.5 mt-3 border border-slate-800 font-sans text-xs text-slate-200 whitespace-pre-line leading-relaxed max-h-80 overflow-y-auto">
+                <div className="bg-slate-900/90 rounded-xl p-3.5 mt-3 border border-slate-800 font-sans text-xs text-slate-200 whitespace-pre-line leading-relaxed max-h-80 mobile-scroll-y">
                   {replaceVariables(script.content)}
                 </div>
               </div>

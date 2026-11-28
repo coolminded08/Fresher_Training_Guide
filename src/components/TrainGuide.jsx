@@ -48,6 +48,7 @@ export const TrainGuide = () => {
   // OpenRailwayMap Interactive State
   const [activeMapPreset, setActiveMapPreset] = useState(openRailwayMapData.viewPresets[0]);
   const [activeMapStyle, setActiveMapStyle] = useState('standard');
+  const [mapTouchEnabled, setMapTouchEnabled] = useState(false);
 
   const subTabs = [
     { id: 'openrailwaymap', label: 'OpenRailwayMap Live', icon: Globe, badge: 'Live Track GIS' },
@@ -262,17 +263,41 @@ export const TrainGuide = () => {
             </div>
           </div>
 
-          {/* Live OpenRailwayMap Iframe Container */}
+          {/* Live OpenRailwayMap Iframe Container with Mobile Scroll Guard */}
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-2 sm:p-3 shadow-2xl relative overflow-hidden">
-            <div className="w-full h-[580px] sm:h-[650px] rounded-xl overflow-hidden border border-slate-800 bg-slate-950 relative">
+            <div className="w-full h-[380px] sm:h-[650px] rounded-xl overflow-hidden border border-slate-800 bg-slate-950 relative">
               <iframe
                 key={`${activeMapPreset.id}-${activeMapStyle}`}
                 src={`https://www.openrailwaymap.org/?style=${activeMapStyle}&lat=${activeMapPreset.lat}&lon=${activeMapPreset.lon}&zoom=${activeMapPreset.zoom}`}
                 title="OpenRailwayMap Kashmir Live GIS Viewer"
-                className="w-full h-full border-0"
+                className={`w-full h-full border-0 ${mapTouchEnabled ? 'pointer-events-auto' : 'pointer-events-none sm:pointer-events-auto'}`}
                 loading="lazy"
                 allow="fullscreen"
               />
+
+              {/* Mobile Touch Unlock Overlay to Prevent Trapping Page Scroll */}
+              {!mapTouchEnabled && (
+                <div
+                  onClick={() => setMapTouchEnabled(true)}
+                  className="sm:hidden absolute inset-0 z-10 bg-slate-950/40 backdrop-blur-[2px] flex flex-col items-center justify-center p-4 text-center cursor-pointer touch-manipulation"
+                >
+                  <span className="px-4 py-2 rounded-xl bg-amber-500 text-slate-950 font-bold text-xs shadow-lg shadow-amber-500/30 flex items-center gap-1.5">
+                    👆 Tap to Pan & Zoom Map
+                  </span>
+                  <span className="text-[10px] text-slate-300 mt-2 bg-slate-900/90 px-2.5 py-1 rounded border border-slate-800">
+                    Swipe freely outside or tap to interact
+                  </span>
+                </div>
+              )}
+
+              {mapTouchEnabled && (
+                <button
+                  onClick={() => setMapTouchEnabled(false)}
+                  className="sm:hidden absolute top-3 right-3 z-20 px-3 py-1.5 rounded-lg bg-slate-900/95 text-amber-300 border border-amber-500/50 text-xs font-semibold shadow-xl touch-manipulation"
+                >
+                  🔒 Lock Map (Scroll Page)
+                </button>
+              )}
             </div>
 
             {/* Quick helper tip banner below iframe */}
@@ -742,8 +767,8 @@ export const TrainGuide = () => {
 
           {/* Interactive Roadmap Layout */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* Station List (2 Cols on lg) */}
-            <div className="lg:col-span-2 space-y-3 max-h-[700px] overflow-y-auto pr-2 no-scrollbar">
+            {/* Station List (Natural flow on mobile, scrollable on lg) */}
+            <div className="lg:col-span-2 space-y-3 lg:max-h-[700px] lg:overflow-y-auto pr-0 lg:pr-2 no-scrollbar">
               {filteredStations.map((station) => {
                 const isSelected = selectedStation?.code === station.code;
                 return (
@@ -1000,7 +1025,7 @@ export const TrainGuide = () => {
               </div>
 
               {/* Timetable Table */}
-              <div className="overflow-x-auto max-h-[600px] no-scrollbar">
+              <div className="overflow-x-auto lg:max-h-[600px] no-scrollbar">
                 <table className="w-full text-left text-xs">
                   <thead className="sticky top-0 bg-slate-900 border-b border-slate-800 z-10">
                     <tr className="text-slate-400">

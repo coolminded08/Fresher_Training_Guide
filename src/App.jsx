@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import { ArrowUp } from 'lucide-react';
 import { Header } from './components/Header';
 import { HistoryGuide } from './components/HistoryGuide';
 import { DestinationWiki } from './components/DestinationWiki';
@@ -19,14 +20,66 @@ import { CareerRoadmap } from './components/CareerRoadmap';
 
 export function App() {
   const [activeTab, setActiveTab] = useState('salesmastery');
+  const [theme, setTheme] = useState(() => {
+    const saved = localStorage.getItem('nst_theme');
+    if (saved === 'light' || saved === 'dark') return saved;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  });
+  const [showScrollTop, setShowScrollTop] = useState(false);
+
+  // Sync theme with document element and localStorage
+  useEffect(() => {
+    const root = document.documentElement;
+    if (theme === 'light') {
+      root.classList.add('light');
+      root.classList.remove('dark');
+      root.setAttribute('data-theme', 'light');
+    } else {
+      root.classList.add('dark');
+      root.classList.remove('light');
+      root.setAttribute('data-theme', 'dark');
+    }
+    localStorage.setItem('nst_theme', theme);
+  }, [theme]);
+
+  // Scroll to top instantly when changing tabs so new view starts at top
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [activeTab]);
+
+  // Track window scroll for Back to Top button
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 300) {
+        setShowScrollTop(true);
+      } else {
+        setShowScrollTop(false);
+      }
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const toggleTheme = () => {
+    setTheme(prev => (prev === 'dark' ? 'light' : 'dark'));
+  };
+
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-950">
-      {/* Top Header & Navigation */}
-      <Header activeTab={activeTab} setActiveTab={setActiveTab} />
+    <div className="min-h-screen w-full max-w-full overflow-x-hidden bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-950 transition-colors duration-200">
+      {/* Top Header & Responsive Navigation */}
+      <Header
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+        theme={theme}
+        toggleTheme={toggleTheme}
+      />
 
-      {/* Main Content Area */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+      {/* Main Content Area - Fully responsive with min-w-0 to prevent mobile container blowout */}
+      <main className="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6 pb-12 min-w-0 overflow-x-clip">
         {activeTab === 'history' && <HistoryGuide />}
         {activeTab === 'wiki' && <DestinationWiki />}
         {activeTab === 'matrix' && <RouteMatrix />}
@@ -45,17 +98,28 @@ export function App() {
         {activeTab === 'career' && <CareerRoadmap />}
       </main>
 
+      {/* Floating Back to Top Button for Smooth Mobile & Tablet Navigation */}
+      {showScrollTop && (
+        <button
+          onClick={scrollToTop}
+          aria-label="Scroll back to top"
+          className="fixed bottom-5 right-5 z-40 p-3 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-xl shadow-amber-500/30 border border-amber-300 transition-all duration-200 transform hover:scale-110 active:scale-95 cursor-pointer flex items-center justify-center touch-manipulation"
+        >
+          <ArrowUp className="w-5 h-5 stroke-[2.5]" />
+        </button>
+      )}
+
       {/* Footer */}
-      <footer className="bg-slate-900 border-t border-slate-800 py-6 mt-12 text-xs text-slate-400">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2">
+      <footer className="bg-slate-900 border-t border-slate-800 py-6 mt-12 text-xs text-slate-400 w-full max-w-full">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+          <div className="flex flex-col sm:flex-row items-center gap-2">
             <span className="font-bold text-white">Northern Shoveller Tour and Travels</span>
-            <span>•</span>
+            <span className="hidden sm:inline">•</span>
             <span>Fresher Training Guide & Sales Operating System</span>
           </div>
 
           <div className="flex items-center gap-4 text-[11px]">
-            <span className="text-slate-500">
+            <span className="text-slate-400 sm:text-slate-500">
               Covers 20 Districts • Fleet (Dzire, Ertiga, Sumo, Crysta, Urbania) • Verified Hotels & Houseboats • NST Vouchers
             </span>
           </div>
