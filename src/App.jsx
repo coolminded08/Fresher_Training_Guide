@@ -3,18 +3,22 @@ import { Header } from './components/Header';
 import { HistoryGuide } from './components/HistoryGuide';
 import { DestinationWiki } from './components/DestinationWiki';
 import { RouteMatrix } from './components/RouteMatrix';
+import { TrainGuide } from './components/TrainGuide';
 import { PackingWeather } from './components/PackingWeather';
+import { FoodGuide } from './components/FoodGuide';
 import { CabFleetGuide } from './components/CabFleetGuide';
 import { HotelDirectory } from './components/HotelDirectory';
 import { CostingEngine } from './components/CostingEngine';
 import { ItineraryBuilder } from './components/ItineraryBuilder';
 import { LeadCRM } from './components/LeadCRM';
+import { SalesMasteryGuide } from './components/SalesMasteryGuide';
 import { ScriptVault } from './components/ScriptVault';
+import { EmergencySOSGuide } from './components/EmergencySOSGuide';
 import { FAQHub } from './components/FAQHub';
 import { CareerRoadmap } from './components/CareerRoadmap';
 
 export function App() {
-  const [activeTab, setActiveTab] = useState('packing');
+  const [activeTab, setActiveTab] = useState('salesmastery');
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-950">
@@ -26,13 +30,17 @@ export function App() {
         {activeTab === 'history' && <HistoryGuide />}
         {activeTab === 'wiki' && <DestinationWiki />}
         {activeTab === 'matrix' && <RouteMatrix />}
+        {activeTab === 'trains' && <TrainGuide />}
         {activeTab === 'packing' && <PackingWeather />}
+        {activeTab === 'food' && <FoodGuide />}
         {activeTab === 'cabs' && <CabFleetGuide />}
         {activeTab === 'hotels' && <HotelDirectory />}
         {activeTab === 'costing' && <CostingEngine />}
         {activeTab === 'itineraries' && <ItineraryBuilder />}
         {activeTab === 'crm' && <LeadCRM />}
+        {activeTab === 'salesmastery' && <SalesMasteryGuide />}
         {activeTab === 'scripts' && <ScriptVault />}
+        {activeTab === 'emergency' && <EmergencySOSGuide />}
         {activeTab === 'faqs' && <FAQHub />}
         {activeTab === 'career' && <CareerRoadmap />}
       </main>

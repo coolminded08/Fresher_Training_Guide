@@ -1,18 +1,22 @@
 import React from 'react';
-import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BedDouble, BookOpen, HelpCircle, Milestone, CloudSun } from 'lucide-react';
+import { Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles, ShieldCheck, Car, BedDouble, BookOpen, HelpCircle, Milestone, CloudSun, Train, UtensilsCrossed, ShieldAlert, Target } from 'lucide-react';
 
 export const Header = ({ activeTab, setActiveTab }) => {
   const tabs = [
     { id: 'history', label: 'History & Heritage', icon: BookOpen, badge: 'Satisar to Modern' },
     { id: 'wiki', label: 'Destination Guide', icon: Compass, badge: '20 Districts' },
     { id: 'matrix', label: 'Route & Distance Matrix', icon: Milestone, badge: 'KM & Altitudes' },
+    { id: 'trains', label: 'Train & Vande Bharat', icon: Train, badge: 'Chenab Bridge & USBRL' },
     { id: 'packing', label: 'Weather & Packing', icon: CloudSun, badge: '12 Months Radar' },
+    { id: 'food', label: 'Food & Dining Guide', icon: UtensilsCrossed, badge: 'Pure Veg, Jain & Wazwan' },
     { id: 'cabs', label: 'Cabs & Fleet Guide', icon: Car, badge: 'Ertiga, Sumo, Crysta' },
     { id: 'hotels', label: 'Hotels & Stays', icon: BedDouble, badge: 'Categories & Directory' },
     { id: 'costing', label: 'Costing Engine', icon: Calculator, badge: 'B2B/B2C Math' },
     { id: 'itineraries', label: 'Itinerary Plans', icon: CalendarDays, badge: '6 Packages' },
     { id: 'crm', label: 'CRM & Lead Tracker', icon: Users, badge: 'Excel Export' },
+    { id: 'salesmastery', label: 'Sales Mastery & AI', icon: Target, badge: 'DISCOVER & Closing' },
     { id: 'scripts', label: 'Sales Scripts', icon: MessageSquareQuote, badge: 'WhatsApp & Email' },
+    { id: 'emergency', label: 'Emergency SOS & AMS', icon: ShieldAlert, badge: '20 Dists & Hospitals' },
     { id: 'faqs', label: 'Advisor FAQs', icon: HelpCircle, badge: 'Easy Answers' },
     { id: 'career', label: 'Operations & Career', icon: TrendingUp, badge: 'Checklists & DSR' }
   ];
