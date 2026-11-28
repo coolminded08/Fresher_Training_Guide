@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { travelHubs, routeConnections, altitudeSafetyTiers, fresherRoutingFatalMistakes } from '../data/routesMatrixData';
+import RouteMap from './RouteMap';
 import { 
   Milestone, 
   MapPin, 
@@ -159,13 +160,24 @@ export const RouteMatrix = () => {
 
         <button
           onClick={() => setActiveTab('rules')}
-          className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+          className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
             activeTab === 'rules'
               ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20'
               : 'text-slate-400 hover:text-white hover:bg-slate-800'
           }`}
         >
           <AlertTriangle className="w-4 h-4" /> Fatal Routing Mistakes (Avoid!)
+        </button>
+
+        <button
+          onClick={() => setActiveTab('routemap')}
+          className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+            activeTab === 'routemap'
+              ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30 font-bold'
+              : 'text-slate-400 hover:text-white hover:bg-slate-800'
+          }`}
+        >
+          <MapPin className="w-4 h-4 text-cyan-400" /> Interactive NH44 Route Map (Leaflet)
         </button>
       </div>
 
@@ -589,6 +601,9 @@ export const RouteMatrix = () => {
           </div>
         </div>
       )}
+
+      {/* TAB 5: LEAFLET NH44 INTERACTIVE ROUTE MAP */}
+      {activeTab === 'routemap' && <RouteMap />}
     </div>
   );
 };

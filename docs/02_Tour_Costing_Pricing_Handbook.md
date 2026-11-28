@@ -135,7 +135,38 @@ $$\text{Net Cost Per Person} = \frac{₹42,900}{2} = ₹21,450 \text{ per pax}$$
 
 ---
 
-## 6. Pro-Tips for Quoting & Negotiation
-1. **Never drop the price without dropping an inclusion:** If a client insists on a ₹2,000 discount, offer: *"Sir, I can reduce ₹2,000 if we shift the houseboat stay from Nigeen Lake to Dal Lake Standard, or switch to CP plan (breakfast only) in Srinagar!"* This protects your margin.
-2. **Beware of Single Occupancy:** 1 solo traveler in a private cab pays double for transport. Always quote high on solo trips.
-3. **Triple Sharing Math:** 3 adults sharing 1 room save ~25% on hotel costs compared to 2 adults in 1 room. Pass some savings to the client to close the deal quickly!
+---
+
+## 7. Interactive Web Costing Calculator (`/costingcalculator`)
+
+The portal features a dedicated, real-time mathematical Costing & Margin Calculator available directly at `websiteurl/costingcalculator` (or `#/costingcalculator`):
+
+### Key Features:
+1. **Direct URL Routing:** Navigating to `/costingcalculator` opens the calculator directly, enabling instant bookmarking, sharing, and quotation generation.
+2. **1-Click Itinerary Presets:**
+   - 🌟 `5N/6D Jewels of Kashmir` (Bestseller #1)
+   - 🏔️ `3N/4D Quick Kashmir Escape` (Weekend Explorer)
+   - ❄️ `6N/7D Grand Kashmir & Doodhpathri` (Family Favorite)
+   - 🌹 `5N/6D Kashmir Honeymoon Royale` (Romance & Luxury)
+   - 🙏 `7N/8D Holy Vaishno Devi + Kashmir Combo` (Pilgrimage + Leisure)
+   - 🌲 `5N/6D Offbeat Gurez & Frontier Kashmir` (Adventure & Peace)
+3. **Automatic Pre-Sales B2B Net Cost Engine:**
+   - Real-time stay math: `(Nights × Destination Net Rate × Rooms) + Meal Plan Modifier`.
+   - Fleet transport math: `Tour Days × Vehicle Daily Net Rate` (Sedan, Ertiga, Crysta, Tempo, Urbania).
+   - Union & sightseeing add-ons: Pahalgam ABC union cab, Sonamarg Zero Point, Tangmarg snow chains, Dal Lake Shikara, Gondola Phase 1 & 2 tickets, and Honeymoon kits.
+4. **Transparent Profit & Margin Controller:**
+   - **Fixed ₹/pax**: Set flat profit per traveler (e.g., ₹2,500/pax, ₹3,500/pax).
+   - **% on Net**: Apply percentage markup (e.g., 15%, 20%, 25%).
+   - **Flat Lump Sum**: Set exact file profit (e.g., ₹6,000 flat).
+   - Live display of **Total Profit Earned**, **Profit/Pax**, and **Net Margin %**.
+5. **Government GST (5%) Toggle:**
+   - Computes 5% tour operator GST with one click, showing both Base Package and GST breakdowns.
+6. **Dual 1-Click Exporters:**
+   - **Copy WhatsApp Quotation:** Formatted with guest name, duration, night stays, vehicle, hotel tier, inclusions, exclusions, and total/per-pax quote amounts.
+   - **Copy Office Net Sheet:** Formatted for Accounts and Team Leaders with vendor net rates, driver DA, hotel costs, and company profit.
+7. **Operator Confirmed Rate Card & Supplier Contract Manager:**
+   - Built-in **Confirmed Tariffs Editor** allowing operators to replace demo benchmarks with real contracted rates from Kashmiri hoteliers, transport operators, and taxi unions.
+   - Instant calculation with custom confirmed room tariffs, vehicle daily rates, and sightseeing add-ons.
+   - Persistent browser storage (`localStorage`) so confirmed contracted tariffs are preserved between sessions.
+   - 1-click **Reset to Standard Benchmarks** button for quick comparison.
+

@@ -28,7 +28,7 @@ export const Header = ({ activeTab, setActiveTab, theme, toggleTheme }) => {
     { id: 'food', label: 'Food & Dining Guide', icon: UtensilsCrossed, badge: 'Pure Veg, Jain & Wazwan', category: 'destinations' },
     { id: 'cabs', label: 'Cabs & Fleet Guide', icon: Car, badge: 'Ertiga, Sumo, Crysta', category: 'fleet' },
     { id: 'hotels', label: 'Hotels & Stays', icon: BedDouble, badge: 'Categories & Directory', category: 'fleet' },
-    { id: 'costing', label: 'Costing Engine', icon: Calculator, badge: 'B2B/B2C Math', category: 'sales' },
+    { id: 'costing', label: 'Costing Calculator', icon: Calculator, badge: 'Pre-Sales & Profit', category: 'sales' },
     { id: 'itineraries', label: 'Itinerary Plans', icon: CalendarDays, badge: '6 Packages', category: 'sales' },
     { id: 'crm', label: 'CRM & Lead Tracker', icon: Users, badge: 'Excel Export', category: 'sales' },
     { id: 'salesmastery', label: 'Sales Mastery & AI', icon: Target, badge: 'DISCOVER & Closing', category: 'sales' },
