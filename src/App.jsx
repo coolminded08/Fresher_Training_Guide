@@ -15,6 +15,7 @@ import { LeadCRM } from './components/LeadCRM';
 import { SalesMasteryGuide } from './components/SalesMasteryGuide';
 import { ScriptVault } from './components/ScriptVault';
 import { EmergencySOSGuide } from './components/EmergencySOSGuide';
+import { GlossaryHub } from './components/GlossaryHub';
 import { FAQHub } from './components/FAQHub';
 import { CareerRoadmap } from './components/CareerRoadmap';
 
@@ -24,6 +25,7 @@ const routeToTab = {
   '/trains': 'trains',
   '/food': 'food',
   '/emergency': 'emergency',
+  '/glossary': 'glossary',
   '/salesmastery': 'salesmastery',
   '/cabs': 'cabs',
   '/hotels': 'hotels',
@@ -43,6 +45,7 @@ const tabToRoute = {
   trains: '/trains',
   food: '/food',
   emergency: '/emergency',
+  glossary: '/glossary',
   salesmastery: '/salesmastery',
   cabs: '/cabs',
   hotels: '/hotels',
@@ -181,6 +184,7 @@ export function App() {
         {activeTab === 'salesmastery' && <SalesMasteryGuide />}
         {activeTab === 'scripts' && <ScriptVault />}
         {activeTab === 'emergency' && <EmergencySOSGuide />}
+        {activeTab === 'glossary' && <GlossaryHub />}
         {activeTab === 'faqs' && <FAQHub />}
         {activeTab === 'career' && <CareerRoadmap />}
       </main>

@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import {
   Compass, Calculator, CalendarDays, Users, MessageSquareQuote, TrendingUp, Sparkles,
   ShieldCheck, Car, BedDouble, BookOpen, HelpCircle, Milestone, CloudSun, Train,
-  UtensilsCrossed, ShieldAlert, Target, Sun, Moon, Menu, X, ChevronRight, ChevronLeft
+  UtensilsCrossed, ShieldAlert, Target, Sun, Moon, Menu, X, ChevronRight, ChevronLeft, Library
 } from 'lucide-react';
 
 export const Header = ({ activeTab, setActiveTab, theme, toggleTheme }) => {
@@ -34,6 +34,7 @@ export const Header = ({ activeTab, setActiveTab, theme, toggleTheme }) => {
     { id: 'salesmastery', label: 'Sales Mastery & AI', icon: Target, badge: 'DISCOVER & Closing', category: 'sales' },
     { id: 'scripts', label: 'Sales Scripts', icon: MessageSquareQuote, badge: 'WhatsApp & Email', category: 'sales' },
     { id: 'emergency', label: 'Emergency SOS & AMS', icon: ShieldAlert, badge: '20 Dists & Hospitals', category: 'operations' },
+    { id: 'glossary', label: 'Trade Glossary', icon: Library, badge: 'Chapter 10 & Lingo', category: 'operations' },
     { id: 'faqs', label: 'Advisor FAQs', icon: HelpCircle, badge: 'Easy Answers', category: 'operations' },
     { id: 'career', label: 'Operations & Career', icon: TrendingUp, badge: 'Checklists & DSR', category: 'operations' }
   ];
